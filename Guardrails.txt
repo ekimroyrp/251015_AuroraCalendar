@@ -1,0 +1,2 @@
+Don't push to github unless I tell you to.
+Don't pull from github unless I tell you to.
