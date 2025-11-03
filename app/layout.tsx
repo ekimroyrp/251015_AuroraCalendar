@@ -3,7 +3,7 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Aurora Calendar",
+  title: "251015_AuroraCalendar",
   description: "A beautifully crafted weekly calendar with event scheduling."
 };
 
